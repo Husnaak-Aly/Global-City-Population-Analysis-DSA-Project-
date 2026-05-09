@@ -24,7 +24,4 @@ This project is a Java-based Data Structures and Algorithms (DSA) application de
 *   Java Development Kit (JDK) 8 or higher.
 *   An IDE (like IntelliJ IDEA, Eclipse, or VS Code) or terminal to compile and run Java code.
 
-### Installation & Execution
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Husnaak-Aly/Global-City-Population-Analysis-DSA-Project.git](https://github.com/Husnaak-Aly/Global-City-Population-Analysis-DSA-Project.git)
+
